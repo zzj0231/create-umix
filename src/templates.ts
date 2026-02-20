@@ -20,7 +20,7 @@ export const templates: Template[] = [
     name: "default",
     display: "Default",
     // TODO: 替换为你的 GitHub 用户名
-    repo: "https://github.com/zzj0231/umi-cla",
+    repo: "zzj0231/umi-cla",
     branch: "main",
     description: "Umi Max + Ant Design Pro，开箱即用企业级模板",
   },
